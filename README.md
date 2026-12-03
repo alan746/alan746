@@ -3,9 +3,7 @@
 Computer Science student at the University of Toronto building backend and
 full-stack systems with Java, Spring Boot, TypeScript, and PostgreSQL.
 
-[Portfolio](https://www.alanxue.website/) ·
-[Email](mailto:alan.xue@mail.utoronto.ca) ·
-[MySend live app](https://mysend.app)
+## [Portfolio](https://www.alanxue.website/)
 
 ## Selected work
 
@@ -38,10 +36,14 @@ A study of whether text-only fine-tuning reduces measured misalignment on
 image-based questions in a vision-language model. The effect held across six
 adapters and two evaluators.
 
-## More about me
+## Interests
 
-I'm interested in backend and full-stack product engineering, application
-security, clean architecture, testing, and production delivery. Outside of
-software, I enjoy mathematics, philosophy, Greek mythology, and Latin.
+I got into computer science through software engineering. I learned to build and
+deploy web apps with React, Spring Boot, and PostgreSQL.
 
-[Explore my personal website →](https://www.alanxue.website/)
+Writing a tool-calling loop in Python got me interested in agents. I went on to
+design Agent Village to explore how multiple agents coordinate work through a
+shared repository and task board.
+
+I'm now exploring large language models and machine learning, especially how
+agents collaborate and how training on text affects responses to images.
