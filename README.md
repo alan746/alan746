@@ -1,7 +1,7 @@
 # Hi, I'm Alan Xue
 
 I’m a computer science student at the University of Toronto. I’m interested in
-how agents work together and how language models behave across text and images.
+software engineering and am currently exploring agents and language models.
 
 ## [Portfolio](https://www.alanxue.website/)
 
@@ -45,5 +45,4 @@ Writing a tool-calling loop in Python got me interested in agents. I went on to
 design Agent Village to explore how multiple agents coordinate work through a
 shared repository and task board.
 
-I'm now exploring large language models and machine learning, especially how
-agents collaborate and how training on text affects responses to images.
+I'm now exploring how language models use tools and how agents collaborate.
