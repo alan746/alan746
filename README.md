@@ -9,50 +9,34 @@ full-stack systems with Java, Spring Boot, TypeScript, and PostgreSQL.
 
 ## Selected work
 
-### [MySend](https://github.com/alan746/MySend) — [Live app](https://mysend.app)
+### Software
 
-A production-deployed workspace for sharing text and files through temporary,
-self-expiring rooms.
+**[MySend](https://github.com/alan746/MySend)** · [Live app](https://mysend.app)
 
-- Designed and built the React interface, Spring Boot API, PostgreSQL data
-  model, temporary file storage, and automated deployment pipeline.
-- Implemented account and room authorization, email verification, rate limits,
-  optimistic clipboard updates, storage quotas, and retry-safe lifecycle cleanup.
-- Added automated web checks, Java tests, and independent Docker builds for both
-  services with GitHub Actions.
+Share text and files through temporary rooms that expire automatically. The app
+uses React, Spring Boot, and PostgreSQL and supports guest access, room
+permissions, and automatic file cleanup.
 
-`Java 21` · `Spring Boot` · `TypeScript` · `React` · `PostgreSQL` · `Flyway` ·
-`Docker` · `GitHub Actions` · `Railway`
+### Agents
 
-### [VDoc](https://github.com/alan746/vdoc) — [Live site](https://vdoc.ink/)
+**[VDoc](https://github.com/alan746/vdoc)** · [Live site](https://vdoc.ink/)
 
-A voice-first document editor for writing, formatting, and revising personal
-documents, with local autosave and optional authenticated cloud storage.
+A voice-first document editor for writing, formatting, and revising documents.
+Voice edits can update text and tables, and each turn can be undone separately.
 
-- Built a React and Tiptap editing workspace with rich text, tables, pagination,
-  named versions, DOCX import/export, and PDF printing.
-- Implemented document operations with target validation, revision checks,
-  atomic batches, and turn-specific undo for voice-driven editing.
-- Separated document editing from voice-session services, with short-lived
-  connection grants, session permissions, and automated architecture and
-  integration checks.
+**[Agent Village](https://github.com/alan746/agent-village)** · [Run replay](https://alan746.github.io/agent-village-web/)
 
-`TypeScript` · `React` · `Tiptap` · `IndexedDB` · `PostgreSQL` ·
-`Drizzle` · `Cloudflare Workers` · `Vitest`
+A multi-agent workspace where four agents take turns working in separate Docker
+containers with a shared repository, chat, and task board. The replay shows
+40 rounds of collaboration on a command-line timetable planner.
 
-### [ScholarMatch](https://github.com/Guancheng-Chen/ScholarMatch) — [Live site](https://scholarmatch.ca/)
+### Machine Learning
 
-A Java desktop application for discovering research collaborators, sharing
-research opportunities, and messaging mutual matches. Built collaboratively by
-a four-person team using Clean Architecture.
+**[Cross-Modal Repair](https://github.com/alan746/Cross-Modal-Repair-Words-Alone-Reduce-Measured-Misalignment-on-Images-in-a-Vision-Language-Model)**
 
-- Owned registration, login and logout, email verification, account settings,
-  password changes, verified email changes, and account deletion.
-- Worked across the use-case, interface-adapter, persistence, and Swing UI layers
-  of the project's Clean Architecture.
-- Contributed to a codebase verified by JUnit, Mockito, Checkstyle, and JaCoCo.
-
-`Java 21` · `Swing` · `Spring Boot` · `PostgreSQL` · `Maven` · `JUnit 5`
+A study of whether text-only fine-tuning reduces measured misalignment on
+image-based questions in a vision-language model. The effect held across six
+adapters and two evaluators.
 
 ## More about me
 
