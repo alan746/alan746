@@ -1,7 +1,7 @@
 # Hi, I'm Alan Xue
 
-Computer Science student at the University of Toronto building backend and
-full-stack systems with Java, Spring Boot, TypeScript, and PostgreSQL.
+I’m a computer science student at the University of Toronto. I’m interested in
+how agents work together and how language models behave across text and images.
 
 ## [Portfolio](https://www.alanxue.website/)
 
