@@ -30,7 +30,7 @@ containers with a shared repository, chat, and task board. The replay shows
 
 ### Machine Learning
 
-**[Cross-Modal Repair](https://github.com/alan746/Cross-Modal-Repair-Words-Alone-Reduce-Measured-Misalignment-on-Images-in-a-Vision-Language-Model)**
+**[Cross-Modal Repair](https://github.com/alan746/Cross-Modal-Repair-Words-Alone-Reduce-Measured-Misalignment-on-Images-in-a-Vision-Language-Model)** · [Paper (arXiv)](https://arxiv.org/abs/2612.06584)
 
 A study of whether text-only fine-tuning reduces measured misalignment on
 image-based questions in a vision-language model. The effect held across six
